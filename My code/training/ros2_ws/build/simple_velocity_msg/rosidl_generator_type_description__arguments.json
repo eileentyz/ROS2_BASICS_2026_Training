@@ -1,0 +1,7 @@
+{
+  "package_name": "simple_velocity_msg",
+  "output_dir": "/home/eileen/training/ros2_ws/build/simple_velocity_msg/rosidl_generator_type_description/simple_velocity_msg",
+  "idl_tuples": [
+    "/home/eileen/training/ros2_ws/build/simple_velocity_msg/rosidl_adapter/simple_velocity_msg:msg/SimpleVelocity.idl"
+  ]
+}

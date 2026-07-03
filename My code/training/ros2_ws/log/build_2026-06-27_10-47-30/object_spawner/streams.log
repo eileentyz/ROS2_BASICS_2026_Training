@@ -1,0 +1,37 @@
+[0.688s] Invoking command in '/home/eileen/training/ros2_ws/src/object_spawner': AMENT_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/eileen/training/ros2_ws/install/perception_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/eileen/training/ros2_ws/build/object_spawner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages:/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_spawner build --build-base /home/eileen/training/ros2_ws/build/object_spawner/build install --record /home/eileen/training/ros2_ws/build/object_spawner/install.log --single-version-externally-managed install_data
+[0.884s] running egg_info
+[0.884s] creating ../../build/object_spawner/object_spawner.egg-info
+[0.895s] writing ../../build/object_spawner/object_spawner.egg-info/PKG-INFO
+[0.895s] writing dependency_links to ../../build/object_spawner/object_spawner.egg-info/dependency_links.txt
+[0.895s] writing entry points to ../../build/object_spawner/object_spawner.egg-info/entry_points.txt
+[0.895s] writing requirements to ../../build/object_spawner/object_spawner.egg-info/requires.txt
+[0.895s] writing top-level names to ../../build/object_spawner/object_spawner.egg-info/top_level.txt
+[0.896s] writing manifest file '../../build/object_spawner/object_spawner.egg-info/SOURCES.txt'
+[0.919s] reading manifest file '../../build/object_spawner/object_spawner.egg-info/SOURCES.txt'
+[0.920s] writing manifest file '../../build/object_spawner/object_spawner.egg-info/SOURCES.txt'
+[0.920s] running build
+[0.920s] running build_py
+[0.920s] creating /home/eileen/training/ros2_ws/build/object_spawner/build
+[0.920s] creating /home/eileen/training/ros2_ws/build/object_spawner/build/lib
+[0.920s] creating /home/eileen/training/ros2_ws/build/object_spawner/build/lib/object_spawner
+[0.920s] copying object_spawner/__init__.py -> /home/eileen/training/ros2_ws/build/object_spawner/build/lib/object_spawner
+[0.920s] copying object_spawner/object_spawner_node.py -> /home/eileen/training/ros2_ws/build/object_spawner/build/lib/object_spawner
+[0.920s] running install
+[0.925s] running install_lib
+[0.937s] creating /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner
+[0.937s] copying /home/eileen/training/ros2_ws/build/object_spawner/build/lib/object_spawner/__init__.py -> /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner
+[0.938s] copying /home/eileen/training/ros2_ws/build/object_spawner/build/lib/object_spawner/object_spawner_node.py -> /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner
+[0.938s] byte-compiling /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner/__init__.py to __init__.cpython-312.pyc
+[0.938s] byte-compiling /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner/object_spawner_node.py to object_spawner_node.cpython-312.pyc
+[0.939s] running install_data
+[0.939s] creating /home/eileen/training/ros2_ws/install/object_spawner/share/ament_index
+[0.939s] creating /home/eileen/training/ros2_ws/install/object_spawner/share/ament_index/resource_index
+[0.939s] creating /home/eileen/training/ros2_ws/install/object_spawner/share/ament_index/resource_index/packages
+[0.939s] copying resource/object_spawner -> /home/eileen/training/ros2_ws/install/object_spawner/share/ament_index/resource_index/packages
+[0.939s] copying package.xml -> /home/eileen/training/ros2_ws/install/object_spawner/share/object_spawner
+[0.939s] running install_egg_info
+[0.954s] Copying ../../build/object_spawner/object_spawner.egg-info to /home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages/object_spawner-0.0.0-py3.12.egg-info
+[0.955s] running install_scripts
+[1.051s] Installing object_spawner_node script to /home/eileen/training/ros2_ws/install/object_spawner/lib/object_spawner
+[1.051s] writing list of installed files to '/home/eileen/training/ros2_ws/build/object_spawner/install.log'
+[1.087s] Invoked command in '/home/eileen/training/ros2_ws/src/object_spawner' returned '0': AMENT_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/eileen/training/ros2_ws/install/perception_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/eileen/training/ros2_ws/build/object_spawner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/object_spawner/lib/python3.12/site-packages:/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/object_spawner build --build-base /home/eileen/training/ros2_ws/build/object_spawner/build install --record /home/eileen/training/ros2_ws/build/object_spawner/install.log --single-version-externally-managed install_data

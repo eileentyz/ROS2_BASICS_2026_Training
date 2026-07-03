@@ -1,0 +1,4 @@
+/home/eileen/training/ros2_ws/install/camera_service/lib/python3.12/site-packages/camera_service/transformation.py:32: SyntaxWarning: invalid escape sequence '\*'
+  """Homogeneous Transformation Matrices and Quaternions.
+/home/eileen/training/ros2_ws/install/camera_service/lib/python3.12/site-packages/camera_service/transformation.py:867: SyntaxWarning: invalid escape sequence '\*'
+  """Return matrix to transform given vector set into second vector set.

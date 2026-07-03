@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/final_assessment_ros2/final_assessment_ros2.egg-info
+writing ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/PKG-INFO
+writing dependency_links to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/dependency_links.txt
+writing entry points to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/entry_points.txt
+writing requirements to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/requires.txt
+writing top-level names to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/top_level.txt
+writing manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+reading manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+writing manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build
+creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib
+creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+copying final_assessment_ros2/final_assessment_node.py -> /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+copying final_assessment_ros2/__init__.py -> /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+running install
+running install_lib
+creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+copying /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2/final_assessment_node.py -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+copying /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2/__init__.py -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+byte-compiling /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2/final_assessment_node.py to final_assessment_node.cpython-312.pyc
+byte-compiling /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index
+creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index
+creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index/packages
+copying resource/final_assessment_ros2 -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index/packages
+copying package.xml -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/final_assessment_ros2
+running install_egg_info
+Copying ../../build/final_assessment_ros2/final_assessment_ros2.egg-info to /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2-0.0.0-py3.12.egg-info
+running install_scripts
+Installing final_assessment_node script to /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/final_assessment_ros2
+writing list of installed files to '/home/eileen/training/ros2_ws/build/final_assessment_ros2/install.log'

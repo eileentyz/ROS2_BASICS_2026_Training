@@ -1,0 +1,2 @@
+[console_scripts]
+teleop_node = teleop_keyboard.teleop_node:main

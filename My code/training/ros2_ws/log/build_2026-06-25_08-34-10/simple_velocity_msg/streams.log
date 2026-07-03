@@ -1,0 +1,241 @@
+[0.026s] Invoking command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/eileen/training/ros2_ws/src/simple_velocity_msg -DCMAKE_INSTALL_PREFIX=/home/eileen/training/ros2_ws/install/simple_velocity_msg
+[0.238s] -- The C compiler identification is GNU 13.3.0
+[0.375s] -- The CXX compiler identification is GNU 13.3.0
+[0.413s] -- Detecting C compiler ABI info
+[0.603s] -- Detecting C compiler ABI info - done
+[0.617s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.618s] -- Detecting C compile features
+[0.619s] -- Detecting C compile features - done
+[0.638s] -- Detecting CXX compiler ABI info
+[0.847s] -- Detecting CXX compiler ABI info - done
+[0.859s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.860s] -- Detecting CXX compile features
+[0.861s] -- Detecting CXX compile features - done
+[0.904s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.250s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.571s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.613s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.760s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.846s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.378s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.766s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.270s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.287s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.403s] -- Found PythonExtra: /usr/bin/python3  
+[3.781s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.838s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.845s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.895s] -- Added test 'lint_cmake' to check CMake code style
+[3.897s] -- Added test 'xmllint' to check XML markup files
+[3.900s] -- Configuring done (3.8s)
+[3.926s] -- Generating done (0.0s)
+[3.934s] -- Build files have been written to: /home/eileen/training/ros2_ws/build/simple_velocity_msg
+[3.941s] Invoked command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/eileen/training/ros2_ws/src/simple_velocity_msg -DCMAKE_INSTALL_PREFIX=/home/eileen/training/ros2_ws/install/simple_velocity_msg
+[3.943s] Invoking command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/eileen/training/ros2_ws/build/simple_velocity_msg -- -j16 -l16
+[3.998s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.998s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[4.006s] [  5%] Built target ament_cmake_python_copy_simple_velocity_msg
+[4.130s] [  5%] Built target simple_velocity_msg__rosidl_generator_type_description
+[4.140s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.144s] [  8%] Built target simple_velocity_msg__rs
+[4.151s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.155s] running egg_info
+[4.155s] creating simple_velocity_msg.egg-info
+[4.166s] writing simple_velocity_msg.egg-info/PKG-INFO
+[4.166s] writing dependency_links to simple_velocity_msg.egg-info/dependency_links.txt
+[4.166s] writing top-level names to simple_velocity_msg.egg-info/top_level.txt
+[4.166s] writing manifest file 'simple_velocity_msg.egg-info/SOURCES.txt'
+[4.199s] reading manifest file 'simple_velocity_msg.egg-info/SOURCES.txt'
+[4.200s] writing manifest file 'simple_velocity_msg.egg-info/SOURCES.txt'
+[4.227s] [ 11%] Built target ament_cmake_python_build_simple_velocity_msg_egg
+[4.302s] [ 11%] Built target simple_velocity_msg__cpp
+[4.315s] [ 20%] [32mBuilding C object CMakeFiles/simple_velocity_msg__rosidl_generator_c.dir/rosidl_generator_c/simple_velocity_msg/msg/detail/simple_velocity__description.c.o[0m
+[4.315s] [ 20%] [32mBuilding C object CMakeFiles/simple_velocity_msg__rosidl_generator_c.dir/rosidl_generator_c/simple_velocity_msg/msg/detail/simple_velocity__type_support.c.o[0m
+[4.315s] [ 20%] [32mBuilding C object CMakeFiles/simple_velocity_msg__rosidl_generator_c.dir/rosidl_generator_c/simple_velocity_msg/msg/detail/simple_velocity__functions.c.o[0m
+[4.364s] [ 22%] [32m[1mLinking C shared library libsimple_velocity_msg__rosidl_generator_c.so[0m
+[4.400s] [ 22%] Built target simple_velocity_msg__rosidl_generator_c
+[4.411s] [ 40%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.411s] [ 40%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.411s] [ 40%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.411s] [ 40%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.411s] [ 40%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.411s] [ 40%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.565s] [ 42%] [32mBuilding CXX object CMakeFiles/simple_velocity_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/simple_velocity_msg/msg/simple_velocity__type_support.cpp.o[0m
+[4.570s] [ 45%] [32mBuilding CXX object CMakeFiles/simple_velocity_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_velocity_msg/msg/simple_velocity__type_support.cpp.o[0m
+[4.577s] [ 51%] [32mBuilding CXX object CMakeFiles/simple_velocity_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/simple_velocity_msg/msg/detail/simple_velocity__type_support.cpp.o[0m
+[4.577s] [ 51%] [32mBuilding C object CMakeFiles/simple_velocity_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_velocity_msg/msg/detail/simple_velocity__type_support.c.o[0m
+[4.588s] [ 57%] [32mBuilding CXX object CMakeFiles/simple_velocity_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/simple_velocity_msg/msg/detail/dds_fastrtps/simple_velocity__type_support.cpp.o[0m
+[4.588s] [ 57%] [32mBuilding CXX object CMakeFiles/simple_velocity_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_velocity_msg/msg/detail/simple_velocity__type_support_c.cpp.o[0m
+[4.607s] [ 60%] [32m[1mLinking CXX shared library libsimple_velocity_msg__rosidl_typesupport_c.so[0m
+[4.607s] [ 62%] [32m[1mLinking C shared library libsimple_velocity_msg__rosidl_typesupport_introspection_c.so[0m
+[4.644s] [ 62%] Built target simple_velocity_msg__rosidl_typesupport_introspection_c
+[4.648s] [ 62%] Built target simple_velocity_msg__rosidl_typesupport_c
+[4.777s] [ 65%] [32m[1mLinking CXX shared library libsimple_velocity_msg__rosidl_typesupport_cpp.so[0m
+[4.786s] [ 68%] [32m[1mLinking CXX shared library libsimple_velocity_msg__rosidl_typesupport_introspection_cpp.so[0m
+[4.819s] [ 68%] Built target simple_velocity_msg__rosidl_typesupport_cpp
+[4.828s] [ 68%] Built target simple_velocity_msg__rosidl_typesupport_introspection_cpp
+[4.883s] [ 74%] [32m[1mLinking CXX shared library libsimple_velocity_msg__rosidl_typesupport_fastrtps_c.so[0m
+[4.884s] [ 74%] [32m[1mLinking CXX shared library libsimple_velocity_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.928s] [ 74%] Built target simple_velocity_msg__rosidl_typesupport_fastrtps_c
+[4.929s] [ 74%] Built target simple_velocity_msg__rosidl_typesupport_fastrtps_cpp
+[4.949s] [ 74%] Built target simple_velocity_msg
+[4.972s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.136s] [ 77%] Built target simple_velocity_msg__py
+[5.159s] [ 80%] [32mBuilding C object CMakeFiles/simple_velocity_msg__rosidl_generator_py.dir/rosidl_generator_py/simple_velocity_msg/msg/_simple_velocity_s.c.o[0m
+[5.258s] [ 82%] [32m[1mLinking C shared library libsimple_velocity_msg__rosidl_generator_py.so[0m
+[5.297s] [ 82%] Built target simple_velocity_msg__rosidl_generator_py
+[5.321s] [ 88%] [32mBuilding C object CMakeFiles/simple_velocity_msg_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.321s] [ 88%] [32mBuilding C object CMakeFiles/simple_velocity_msg_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.321s] [ 91%] [32mBuilding C object CMakeFiles/simple_velocity_msg_s__rosidl_typesupport_c.dir/rosidl_generator_py/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[5.389s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_introspection_c.so[0m
+[5.389s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_c.so[0m
+[5.392s] [100%] [32m[1mLinking C shared module rosidl_generator_py/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.423s] [100%] Built target simple_velocity_msg_s__rosidl_typesupport_c
+[5.423s] [100%] Built target simple_velocity_msg_s__rosidl_typesupport_introspection_c
+[5.423s] [100%] Built target simple_velocity_msg_s__rosidl_typesupport_fastrtps_c
+[5.435s] Invoked command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/eileen/training/ros2_ws/build/simple_velocity_msg -- -j16 -l16
+[5.447s] Invoking command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/eileen/training/ros2_ws/build/simple_velocity_msg
+[5.457s] -- Install configuration: ""
+[5.457s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/ament_index/resource_index/rosidl_interfaces/simple_velocity_msg
+[5.457s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/msg/SimpleVelocity.json
+[5.457s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/simple_velocity.h
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/rosidl_generator_c__visibility_control.h
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__type_support.c
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__functions.c
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__functions.h
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__description.c
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__type_support.h
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__struct.h
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/library_path.sh
+[5.458s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/library_path.dsv
+[5.459s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_generator_c.so
+[5.459s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_generator_c.so" to ""
+[5.459s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.459s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.459s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.459s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.459s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__rosidl_typesupport_fastrtps_c.h
+[5.459s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_fastrtps_c.so
+[5.459s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[5.459s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.459s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.459s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.460s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.460s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__type_support.c
+[5.460s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__rosidl_typesupport_introspection_c.h
+[5.460s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_introspection_c.so
+[5.460s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_introspection_c.so" to ""
+[5.460s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_c.so
+[5.460s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_c.so" to ""
+[5.460s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.460s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.460s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.460s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/simple_velocity.hpp
+[5.460s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__struct.hpp
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__builder.hpp
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__type_support.hpp
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__traits.hpp
+[5.461s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.461s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.461s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/dds_fastrtps
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.461s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_fastrtps_cpp.so
+[5.461s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.462s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg
+[5.462s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg
+[5.462s] -- Up-to-date: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail
+[5.462s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__type_support.cpp
+[5.462s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/include/simple_velocity_msg/simple_velocity_msg/msg/detail/simple_velocity__rosidl_typesupport_introspection_cpp.hpp
+[5.462s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_introspection_cpp.so
+[5.462s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[5.462s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_cpp.so
+[5.463s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_typesupport_cpp.so" to ""
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/pythonpath.sh
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/pythonpath.dsv
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg-0.0.0-py3.12.egg-info
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg-0.0.0-py3.12.egg-info/top_level.txt
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg-0.0.0-py3.12.egg-info/PKG-INFO
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_introspection_c.so
+[5.463s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_fastrtps_c.so
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/__init__.py
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_c.so
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_c.c
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg/_simple_velocity_s.c
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg/__init__.py
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg/_simple_velocity.py
+[5.464s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/_simple_velocity_msg_s.ep.rosidl_typesupport_introspection_c.c
+[5.495s] Listing '/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg'...
+[5.495s] Compiling '/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/__init__.py'...
+[5.495s] Listing '/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg'...
+[5.496s] Compiling '/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg/__init__.py'...
+[5.496s] Compiling '/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/msg/_simple_velocity.py'...
+[5.499s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_fastrtps_c.so
+[5.499s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.499s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_introspection_c.so
+[5.499s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_introspection_c.so" to ""
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_c.so
+[5.500s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/python3.12/site-packages/simple_velocity_msg/simple_velocity_msg_s__rosidl_typesupport_c.so" to ""
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_generator_py.so
+[5.500s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/simple_velocity_msg/lib/libsimple_velocity_msg__rosidl_generator_py.so" to ""
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/ament_index/resource_index/rust_packages/simple_velocity_msg
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/Cargo.toml
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/src
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/src/msg.rs
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/src/msg
+[5.500s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/src/msg/rmw.rs
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/src/lib.rs
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/rust/build.rs
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/msg/SimpleVelocity.idl
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/msg/SimpleVelocity.msg
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/ament_index/resource_index/package_run_dependencies/simple_velocity_msg
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/ament_index/resource_index/parent_prefix_path/simple_velocity_msg
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/ament_prefix_path.sh
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/ament_prefix_path.dsv
+[5.501s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/path.sh
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/environment/path.dsv
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/local_setup.bash
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/local_setup.sh
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/local_setup.zsh
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/local_setup.dsv
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/package.dsv
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/ament_index/resource_index/packages/simple_velocity_msg
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_generator_cExport.cmake
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_generator_cExport-noconfig.cmake
+[5.502s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_introspection_cExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_cExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_cExport-noconfig.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_generator_cppExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_introspection_cppExport.cmake
+[5.503s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_cppExport.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_generator_pyExport.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/export_simple_velocity_msg__rosidl_generator_pyExport-noconfig.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/rosidl_cmake-extras.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/ament_cmake_export_targets-extras.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.504s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.505s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.505s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msgConfig.cmake
+[5.505s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/cmake/simple_velocity_msgConfig-version.cmake
+[5.505s] -- Installing: /home/eileen/training/ros2_ws/install/simple_velocity_msg/share/simple_velocity_msg/package.xml
+[5.508s] Invoked command in '/home/eileen/training/ros2_ws/build/simple_velocity_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/training/ros2_ws/install/teleop_keyboard:/home/eileen/training/ros2_ws/install/pingpong_pkg:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/eileen/training/ros2_ws/build/simple_velocity_msg

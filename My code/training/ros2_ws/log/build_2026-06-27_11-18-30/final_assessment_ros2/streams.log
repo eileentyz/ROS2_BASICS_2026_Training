@@ -1,0 +1,37 @@
+[0.527s] Invoking command in '/home/eileen/training/ros2_ws/src/final_assessment_ros2': AMENT_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/eileen/training/ros2_ws/install/perception_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/eileen/training/ros2_ws/build/final_assessment_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages:/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_assessment_ros2 build --build-base /home/eileen/training/ros2_ws/build/final_assessment_ros2/build install --record /home/eileen/training/ros2_ws/build/final_assessment_ros2/install.log --single-version-externally-managed install_data
+[0.685s] running egg_info
+[0.686s] creating ../../build/final_assessment_ros2/final_assessment_ros2.egg-info
+[0.695s] writing ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/PKG-INFO
+[0.695s] writing dependency_links to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/dependency_links.txt
+[0.695s] writing entry points to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/entry_points.txt
+[0.695s] writing requirements to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/requires.txt
+[0.696s] writing top-level names to ../../build/final_assessment_ros2/final_assessment_ros2.egg-info/top_level.txt
+[0.696s] writing manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+[0.716s] reading manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+[0.717s] writing manifest file '../../build/final_assessment_ros2/final_assessment_ros2.egg-info/SOURCES.txt'
+[0.717s] running build
+[0.717s] running build_py
+[0.717s] creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build
+[0.717s] creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib
+[0.717s] creating /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+[0.717s] copying final_assessment_ros2/final_assessment_node.py -> /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+[0.717s] copying final_assessment_ros2/__init__.py -> /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2
+[0.717s] running install
+[0.721s] running install_lib
+[0.731s] creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+[0.731s] copying /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2/final_assessment_node.py -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+[0.732s] copying /home/eileen/training/ros2_ws/build/final_assessment_ros2/build/lib/final_assessment_ros2/__init__.py -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2
+[0.732s] byte-compiling /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2/final_assessment_node.py to final_assessment_node.cpython-312.pyc
+[0.733s] byte-compiling /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2/__init__.py to __init__.cpython-312.pyc
+[0.733s] running install_data
+[0.733s] creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index
+[0.733s] creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index
+[0.733s] creating /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index/packages
+[0.733s] copying resource/final_assessment_ros2 -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/ament_index/resource_index/packages
+[0.733s] copying package.xml -> /home/eileen/training/ros2_ws/install/final_assessment_ros2/share/final_assessment_ros2
+[0.733s] running install_egg_info
+[0.744s] Copying ../../build/final_assessment_ros2/final_assessment_ros2.egg-info to /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages/final_assessment_ros2-0.0.0-py3.12.egg-info
+[0.745s] running install_scripts
+[0.826s] Installing final_assessment_node script to /home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/final_assessment_ros2
+[0.827s] writing list of installed files to '/home/eileen/training/ros2_ws/build/final_assessment_ros2/install.log'
+[0.847s] Invoked command in '/home/eileen/training/ros2_ws/src/final_assessment_ros2' returned '0': AMENT_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/eileen/training/ros2_ws/install/perception_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/eileen/training/ros2_ws/install/perception_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/eileen/training/ros2_ws/build/final_assessment_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/final_assessment_ros2/lib/python3.12/site-packages:/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_assessment_ros2 build --build-base /home/eileen/training/ros2_ws/build/final_assessment_ros2/build install --record /home/eileen/training/ros2_ws/build/final_assessment_ros2/install.log --single-version-externally-managed install_data

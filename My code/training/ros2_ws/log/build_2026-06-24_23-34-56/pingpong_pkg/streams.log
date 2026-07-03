@@ -1,0 +1,28 @@
+[0.496s] Invoking command in '/home/eileen/training/ros2_ws/src/pingpong_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/eileen/training/ros2_ws/build/pingpong_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pingpong_pkg build --build-base /home/eileen/training/ros2_ws/build/pingpong_pkg/build install --record /home/eileen/training/ros2_ws/build/pingpong_pkg/install.log --single-version-externally-managed install_data
+[0.651s] running egg_info
+[0.661s] writing ../../build/pingpong_pkg/pingpong_pkg.egg-info/PKG-INFO
+[0.661s] writing dependency_links to ../../build/pingpong_pkg/pingpong_pkg.egg-info/dependency_links.txt
+[0.661s] writing entry points to ../../build/pingpong_pkg/pingpong_pkg.egg-info/entry_points.txt
+[0.661s] writing requirements to ../../build/pingpong_pkg/pingpong_pkg.egg-info/requires.txt
+[0.661s] writing top-level names to ../../build/pingpong_pkg/pingpong_pkg.egg-info/top_level.txt
+[0.680s] reading manifest file '../../build/pingpong_pkg/pingpong_pkg.egg-info/SOURCES.txt'
+[0.681s] writing manifest file '../../build/pingpong_pkg/pingpong_pkg.egg-info/SOURCES.txt'
+[0.681s] running build
+[0.681s] running build_py
+[0.681s] copying pingpong_pkg/player1.py -> /home/eileen/training/ros2_ws/build/pingpong_pkg/build/lib/pingpong_pkg
+[0.681s] copying pingpong_pkg/player2.py -> /home/eileen/training/ros2_ws/build/pingpong_pkg/build/lib/pingpong_pkg
+[0.681s] running install
+[0.685s] running install_lib
+[0.696s] copying /home/eileen/training/ros2_ws/build/pingpong_pkg/build/lib/pingpong_pkg/player1.py -> /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg
+[0.696s] copying /home/eileen/training/ros2_ws/build/pingpong_pkg/build/lib/pingpong_pkg/player2.py -> /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg
+[0.697s] byte-compiling /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg/player1.py to player1.cpython-312.pyc
+[0.697s] byte-compiling /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg/player2.py to player2.cpython-312.pyc
+[0.697s] running install_data
+[0.698s] running install_egg_info
+[0.711s] removing '/home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[0.712s] Copying ../../build/pingpong_pkg/pingpong_pkg.egg-info to /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages/pingpong_pkg-0.0.0-py3.12.egg-info
+[0.712s] running install_scripts
+[0.788s] Installing player1 script to /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/pingpong_pkg
+[0.789s] Installing player2 script to /home/eileen/training/ros2_ws/install/pingpong_pkg/lib/pingpong_pkg
+[0.789s] writing list of installed files to '/home/eileen/training/ros2_ws/build/pingpong_pkg/install.log'
+[0.809s] Invoked command in '/home/eileen/training/ros2_ws/src/pingpong_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/eileen/training/ros2_ws/build/pingpong_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/pingpong_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pingpong_pkg build --build-base /home/eileen/training/ros2_ws/build/pingpong_pkg/build install --record /home/eileen/training/ros2_ws/build/pingpong_pkg/install.log --single-version-externally-managed install_data

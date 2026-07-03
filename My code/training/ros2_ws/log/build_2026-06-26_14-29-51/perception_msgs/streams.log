@@ -1,0 +1,249 @@
+[0.014s] Invoking command in '/home/eileen/training/ros2_ws/build/perception_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/eileen/training/ros2_ws/src/perception_msgs -DCMAKE_INSTALL_PREFIX=/home/eileen/training/ros2_ws/install/perception_msgs
+[0.136s] -- The C compiler identification is GNU 13.3.0
+[0.218s] -- The CXX compiler identification is GNU 13.3.0
+[0.240s] -- Detecting C compiler ABI info
+[0.339s] -- Detecting C compiler ABI info - done
+[0.344s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.345s] -- Detecting C compile features
+[0.346s] -- Detecting C compile features - done
+[0.356s] -- Detecting CXX compiler ABI info
+[0.453s] -- Detecting CXX compiler ABI info - done
+[0.460s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.460s] -- Detecting CXX compile features
+[0.460s] -- Detecting CXX compile features - done
+[0.483s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.645s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.809s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.892s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.916s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.942s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.969s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.028s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.063s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.635s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.365s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.651s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.667s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.781s] -- Found PythonExtra: /usr/bin/python3  
+[3.139s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.223s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.230s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.276s] -- Added test 'lint_cmake' to check CMake code style
+[3.278s] -- Added test 'xmllint' to check XML markup files
+[3.281s] -- Configuring done (3.2s)
+[3.312s] -- Generating done (0.0s)
+[3.321s] -- Build files have been written to: /home/eileen/training/ros2_ws/build/perception_msgs
+[3.332s] Invoked command in '/home/eileen/training/ros2_ws/build/perception_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/eileen/training/ros2_ws/src/perception_msgs -DCMAKE_INSTALL_PREFIX=/home/eileen/training/ros2_ws/install/perception_msgs
+[3.333s] Invoking command in '/home/eileen/training/ros2_ws/build/perception_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/eileen/training/ros2_ws/build/perception_msgs -- -j16 -l16
+[3.386s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.387s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.396s] [  5%] Built target ament_cmake_python_copy_perception_msgs
+[3.521s] [  5%] Built target perception_msgs__rosidl_generator_type_description
+[3.533s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.543s] [ 11%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.543s] running egg_info
+[3.544s] creating perception_msgs.egg-info
+[3.545s] [ 11%] Built target perception_msgs__rs
+[3.554s] writing perception_msgs.egg-info/PKG-INFO
+[3.554s] writing dependency_links to perception_msgs.egg-info/dependency_links.txt
+[3.555s] writing top-level names to perception_msgs.egg-info/top_level.txt
+[3.555s] writing manifest file 'perception_msgs.egg-info/SOURCES.txt'
+[3.586s] reading manifest file 'perception_msgs.egg-info/SOURCES.txt'
+[3.586s] writing manifest file 'perception_msgs.egg-info/SOURCES.txt'
+[3.611s] [ 11%] Built target ament_cmake_python_build_perception_msgs_egg
+[3.722s] [ 11%] Built target perception_msgs__cpp
+[3.734s] [ 17%] [32mBuilding C object CMakeFiles/perception_msgs__rosidl_generator_c.dir/rosidl_generator_c/perception_msgs/srv/detail/get_object_location__type_support.c.o[0m
+[3.734s] [ 17%] [32mBuilding C object CMakeFiles/perception_msgs__rosidl_generator_c.dir/rosidl_generator_c/perception_msgs/srv/detail/get_object_location__description.c.o[0m
+[3.734s] [ 20%] [32mBuilding C object CMakeFiles/perception_msgs__rosidl_generator_c.dir/rosidl_generator_c/perception_msgs/srv/detail/get_object_location__functions.c.o[0m
+[3.796s] [ 22%] [32m[1mLinking C shared library libperception_msgs__rosidl_generator_c.so[0m
+[3.836s] [ 22%] Built target perception_msgs__rosidl_generator_c
+[3.849s] [ 37%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.849s] [ 37%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.849s] [ 37%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.849s] [ 37%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.849s] [ 40%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.849s] [ 40%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.015s] [ 45%] [32mBuilding CXX object CMakeFiles/perception_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/perception_msgs/srv/get_object_location__type_support.cpp.o[0m
+[4.015s] [ 45%] [32mBuilding CXX object CMakeFiles/perception_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/perception_msgs/srv/get_object_location__type_support.cpp.o[0m
+[4.034s] [ 51%] [32mBuilding CXX object CMakeFiles/perception_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/perception_msgs/srv/detail/get_object_location__type_support.cpp.o[0m
+[4.034s] [ 51%] [32mBuilding C object CMakeFiles/perception_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/perception_msgs/srv/detail/get_object_location__type_support.c.o[0m
+[4.051s] [ 54%] [32mBuilding CXX object CMakeFiles/perception_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/perception_msgs/srv/detail/dds_fastrtps/get_object_location__type_support.cpp.o[0m
+[4.061s] [ 57%] [32m[1mLinking CXX shared library libperception_msgs__rosidl_typesupport_c.so[0m
+[4.061s] [ 60%] [32mBuilding CXX object CMakeFiles/perception_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/perception_msgs/srv/detail/get_object_location__type_support_c.cpp.o[0m
+[4.075s] [ 62%] [32m[1mLinking C shared library libperception_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.103s] [ 62%] Built target perception_msgs__rosidl_typesupport_c
+[4.112s] [ 62%] Built target perception_msgs__rosidl_typesupport_introspection_c
+[4.301s] [ 65%] [32m[1mLinking CXX shared library libperception_msgs__rosidl_typesupport_cpp.so[0m
+[4.316s] [ 68%] [32m[1mLinking CXX shared library libperception_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[4.374s] [ 68%] Built target perception_msgs__rosidl_typesupport_cpp
+[4.386s] [ 68%] Built target perception_msgs__rosidl_typesupport_introspection_cpp
+[4.395s] [ 71%] [32m[1mLinking CXX shared library libperception_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.445s] [ 71%] Built target perception_msgs__rosidl_typesupport_fastrtps_c
+[4.456s] [ 74%] [32m[1mLinking CXX shared library libperception_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.526s] [ 74%] Built target perception_msgs__rosidl_typesupport_fastrtps_cpp
+[4.549s] [ 74%] Built target perception_msgs
+[4.571s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.793s] [ 77%] Built target perception_msgs__py
+[4.820s] [ 80%] [32mBuilding C object CMakeFiles/perception_msgs__rosidl_generator_py.dir/rosidl_generator_py/perception_msgs/srv/_get_object_location_s.c.o[0m
+[4.944s] [ 82%] [32m[1mLinking C shared library libperception_msgs__rosidl_generator_py.so[0m
+[4.989s] [ 82%] Built target perception_msgs__rosidl_generator_py
+[5.012s] [ 88%] [32mBuilding C object CMakeFiles/perception_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.012s] [ 88%] [32mBuilding C object CMakeFiles/perception_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.012s] [ 91%] [32mBuilding C object CMakeFiles/perception_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[5.091s] [100%] [32m[1mLinking C shared module rosidl_generator_py/perception_msgs/perception_msgs_s__rosidl_typesupport_c.so[0m
+[5.091s] [100%] [32m[1mLinking C shared module rosidl_generator_py/perception_msgs/perception_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.091s] [100%] [32m[1mLinking C shared module rosidl_generator_py/perception_msgs/perception_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[5.121s] [100%] Built target perception_msgs_s__rosidl_typesupport_c
+[5.121s] [100%] Built target perception_msgs_s__rosidl_typesupport_introspection_c
+[5.121s] [100%] Built target perception_msgs_s__rosidl_typesupport_fastrtps_c
+[5.133s] Invoked command in '/home/eileen/training/ros2_ws/build/perception_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/eileen/training/ros2_ws/build/perception_msgs -- -j16 -l16
+[5.144s] Invoking command in '/home/eileen/training/ros2_ws/build/perception_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/eileen/training/ros2_ws/build/perception_msgs
+[5.153s] -- Install configuration: ""
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/ament_index/resource_index/rosidl_interfaces/perception_msgs
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/srv/GetObjectLocation.json
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg/rosidl_generator_c__visibility_control.h
+[5.153s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/get_object_location.h
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__struct.h
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__type_support.h
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__functions.c
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__type_support.c
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__functions.h
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__description.c
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/library_path.sh
+[5.154s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/library_path.dsv
+[5.155s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_generator_c.so
+[5.155s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_generator_c.so" to ""
+[5.155s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.155s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg
+[5.155s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.155s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.155s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.155s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__rosidl_typesupport_fastrtps_c.h
+[5.155s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_fastrtps_c.so
+[5.156s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[5.156s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.156s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg
+[5.156s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.156s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/get_object_location.hpp
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__struct.hpp
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__type_support.hpp
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__traits.hpp
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__builder.hpp
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/dds_fastrtps
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__rosidl_typesupport_fastrtps_cpp.hpp
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_fastrtps_cpp.so
+[5.157s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.157s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__type_support.c
+[5.157s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__rosidl_typesupport_introspection_c.h
+[5.158s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_introspection_c.so
+[5.158s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_introspection_c.so" to ""
+[5.158s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_c.so
+[5.158s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_c.so" to ""
+[5.158s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs
+[5.158s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv
+[5.158s] -- Up-to-date: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail
+[5.158s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__type_support.cpp
+[5.158s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/include/perception_msgs/perception_msgs/srv/detail/get_object_location__rosidl_typesupport_introspection_cpp.hpp
+[5.159s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_introspection_cpp.so
+[5.159s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[5.159s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_cpp.so
+[5.159s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_typesupport_cpp.so" to ""
+[5.159s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/pythonpath.sh
+[5.159s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/pythonpath.dsv
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs-0.0.0-py3.12.egg-info
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_c.so
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/__init__.py
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_c.c
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.160s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_fastrtps_c.so
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_introspection_c.so
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/_perception_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv/_get_object_location.py
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv/_get_object_location_s.c
+[5.161s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv/__init__.py
+[5.192s] Listing '/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs'...
+[5.192s] Compiling '/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/__init__.py'...
+[5.192s] Listing '/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv'...
+[5.192s] Compiling '/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv/__init__.py'...
+[5.192s] Compiling '/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/srv/_get_object_location.py'...
+[5.196s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_fastrtps_c.so
+[5.197s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.197s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_introspection_c.so
+[5.197s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[5.198s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_c.so
+[5.198s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/python3.12/site-packages/perception_msgs/perception_msgs_s__rosidl_typesupport_c.so" to ""
+[5.198s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_generator_py.so
+[5.198s] -- Set non-toolchain portion of runtime path of "/home/eileen/training/ros2_ws/install/perception_msgs/lib/libperception_msgs__rosidl_generator_py.so" to ""
+[5.198s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/ament_index/resource_index/rust_packages/perception_msgs
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/Cargo.toml
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/src
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/src/srv.rs
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/src/srv
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/src/srv/rmw.rs
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/src/lib.rs
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/rust/build.rs
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/srv/GetObjectLocation.idl
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/srv/GetObjectLocation.srv
+[5.199s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/ament_index/resource_index/package_run_dependencies/perception_msgs
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/ament_index/resource_index/parent_prefix_path/perception_msgs
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/ament_prefix_path.sh
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/ament_prefix_path.dsv
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/path.sh
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/environment/path.dsv
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/local_setup.bash
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/local_setup.sh
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/local_setup.zsh
+[5.200s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/local_setup.dsv
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/package.dsv
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/ament_index/resource_index/packages/perception_msgs
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_generator_cExport.cmake
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_generator_cExport-noconfig.cmake
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_generator_cppExport.cmake
+[5.201s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_introspection_cExport.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_cExport.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.202s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_cppExport.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_generator_pyExport.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/export_perception_msgs__rosidl_generator_pyExport-noconfig.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/rosidl_cmake-extras.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.203s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgsConfig.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/cmake/perception_msgsConfig-version.cmake
+[5.204s] -- Installing: /home/eileen/training/ros2_ws/install/perception_msgs/share/perception_msgs/package.xml
+[5.207s] Invoked command in '/home/eileen/training/ros2_ws/build/perception_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/eileen/turtlebot3_ws/install/turtlebot_vda5050_adapter:/home/eileen/turtlebot3_ws/install/turtlebot3_teleop:/home/eileen/turtlebot3_ws/install/turtlebot3_example:/home/eileen/turtlebot3_ws/install/coffee_delivery_demo:/home/eileen/install/turtlebot_vda5050_adapter:/home/eileen/install/turtlebot3_teleop:/home/eileen/install/turtlebot3_example:/home/eileen/install/teleop_keyboard:/home/eileen/install/smart_lighting_controller:/home/eileen/install/coffee_delivery_demo:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/eileen/training/ros2_ws/build/perception_msgs

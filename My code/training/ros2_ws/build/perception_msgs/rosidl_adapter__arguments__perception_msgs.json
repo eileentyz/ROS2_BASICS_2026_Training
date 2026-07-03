@@ -1,0 +1,6 @@
+{
+  "package_name": "perception_msgs",
+  "non_idl_tuples": [
+    "/home/eileen/training/ros2_ws/src/perception_msgs:srv/GetObjectLocation.srv"
+  ]
+}

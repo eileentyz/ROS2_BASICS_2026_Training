@@ -1,0 +1,2 @@
+[console_scripts]
+simple_velocity_sub_node = custom_msg_subscriber.simple_velocity_sub_node:main

@@ -1,0 +1,2 @@
+[console_scripts]
+aruco_detection_node = camera_service.aruco_detection_node:main

@@ -1,0 +1,2 @@
+[console_scripts]
+final_assessment_node = final_assessment_ros2.final_assessment_node:main

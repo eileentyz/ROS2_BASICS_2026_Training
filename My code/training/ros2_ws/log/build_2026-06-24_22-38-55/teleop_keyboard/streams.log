@@ -1,0 +1,37 @@
+[1.091s] Invoking command in '/home/eileen/training/ros2_ws/src/teleop_keyboard': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/eileen/training/ros2_ws/build/teleop_keyboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_keyboard build --build-base /home/eileen/training/ros2_ws/build/teleop_keyboard/build install --record /home/eileen/training/ros2_ws/build/teleop_keyboard/install.log --single-version-externally-managed install_data
+[1.304s] running egg_info
+[1.304s] creating ../../build/teleop_keyboard/teleop_keyboard.egg-info
+[1.318s] writing ../../build/teleop_keyboard/teleop_keyboard.egg-info/PKG-INFO
+[1.318s] writing dependency_links to ../../build/teleop_keyboard/teleop_keyboard.egg-info/dependency_links.txt
+[1.318s] writing entry points to ../../build/teleop_keyboard/teleop_keyboard.egg-info/entry_points.txt
+[1.318s] writing requirements to ../../build/teleop_keyboard/teleop_keyboard.egg-info/requires.txt
+[1.318s] writing top-level names to ../../build/teleop_keyboard/teleop_keyboard.egg-info/top_level.txt
+[1.318s] writing manifest file '../../build/teleop_keyboard/teleop_keyboard.egg-info/SOURCES.txt'
+[1.340s] reading manifest file '../../build/teleop_keyboard/teleop_keyboard.egg-info/SOURCES.txt'
+[1.340s] writing manifest file '../../build/teleop_keyboard/teleop_keyboard.egg-info/SOURCES.txt'
+[1.340s] running build
+[1.341s] running build_py
+[1.341s] creating /home/eileen/training/ros2_ws/build/teleop_keyboard/build
+[1.341s] creating /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib
+[1.341s] creating /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib/teleop_keyboard
+[1.341s] copying teleop_keyboard/teleop_node.py -> /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib/teleop_keyboard
+[1.341s] copying teleop_keyboard/__init__.py -> /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib/teleop_keyboard
+[1.341s] running install
+[1.345s] running install_lib
+[1.356s] creating /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard
+[1.356s] copying /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib/teleop_keyboard/teleop_node.py -> /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard
+[1.357s] copying /home/eileen/training/ros2_ws/build/teleop_keyboard/build/lib/teleop_keyboard/__init__.py -> /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard
+[1.357s] byte-compiling /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard/teleop_node.py to teleop_node.cpython-312.pyc
+[1.358s] byte-compiling /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard/__init__.py to __init__.cpython-312.pyc
+[1.358s] running install_data
+[1.358s] creating /home/eileen/training/ros2_ws/install/teleop_keyboard/share/ament_index
+[1.358s] creating /home/eileen/training/ros2_ws/install/teleop_keyboard/share/ament_index/resource_index
+[1.359s] creating /home/eileen/training/ros2_ws/install/teleop_keyboard/share/ament_index/resource_index/packages
+[1.359s] copying resource/teleop_keyboard -> /home/eileen/training/ros2_ws/install/teleop_keyboard/share/ament_index/resource_index/packages
+[1.359s] copying package.xml -> /home/eileen/training/ros2_ws/install/teleop_keyboard/share/teleop_keyboard
+[1.359s] running install_egg_info
+[1.373s] Copying ../../build/teleop_keyboard/teleop_keyboard.egg-info to /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages/teleop_keyboard-0.0.0-py3.12.egg-info
+[1.374s] running install_scripts
+[1.477s] Installing teleop_node script to /home/eileen/training/ros2_ws/install/teleop_keyboard/lib/teleop_keyboard
+[1.478s] writing list of installed files to '/home/eileen/training/ros2_ws/build/teleop_keyboard/install.log'
+[1.534s] Invoked command in '/home/eileen/training/ros2_ws/src/teleop_keyboard' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/eileen/training/ros2_ws/build/teleop_keyboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/eileen/training/ros2_ws/install/teleop_keyboard/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/teleop_keyboard build --build-base /home/eileen/training/ros2_ws/build/teleop_keyboard/build install --record /home/eileen/training/ros2_ws/build/teleop_keyboard/install.log --single-version-externally-managed install_data

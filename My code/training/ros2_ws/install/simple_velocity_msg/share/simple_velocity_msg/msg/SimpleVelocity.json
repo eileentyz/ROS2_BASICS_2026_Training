@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "simple_velocity_msg/msg/SimpleVelocity",
+      "fields": [
+        {
+          "name": "linear_velocity",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "angular_velocity",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "simple_velocity_msg/msg/SimpleVelocity",
+      "hash_string": "RIHS01_d79fd845b83ceab74321056f8b7636553787110145a215d917ed063d152e4ce0"
+    }
+  ]
+}
